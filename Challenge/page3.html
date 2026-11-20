@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge - Setup</title>
+</head>
+
+<body style="
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    background:linear-gradient(135deg,#10172a,#293c70);
+">
+
+    <div style="
+        background:white;
+        padding:40px;
+        border-radius:18px;
+        width:320px;
+        text-align:center;
+        box-shadow:0 15px 40px rgba(0,0,0,0.3);
+    ">
+
+        <h1 style="color:#243b70;font-size:32px;">
+            Setup ⚙️
+        </h1>
+
+        <p style="color:#666;margin-bottom:25px;">
+            Would you like to receive product updates?
+        </p>
+
+        <form>
+            <label style="
+                display:flex;
+                align-items:center;
+                gap:12px;
+                padding:14px;
+                border:1px solid #ddd;
+                border-radius:10px;
+                margin-bottom:12px;
+                cursor:pointer;
+                text-align:left;
+            ">
+                <input type="radio" name="updates" value="Yes">
+                Yes, keep me updated!
+            </label>
+
+            <label style="
+                display:flex;
+                align-items:center;
+                gap:12px;
+                padding:14px;
+                border:1px solid #ddd;
+                border-radius:10px;
+                margin-bottom:25px;
+                cursor:pointer;
+                text-align:left;
+            ">
+                <input type="radio" name="updates" value="No">
+                No, thanks.
+            </label>
+        </form>
+
+        <a href="page4.html" style="
+            display:inline-block;
+            background:#3867e8;
+            color:white;
+            padding:13px 35px;
+            border-radius:9px;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        "
+        onmouseover="this.style.background='#244bb5';this.style.transform='scale(1.05)'"
+        onmouseout="this.style.background='#3867e8';this.style.transform='scale(1)'">
+            Next →
+        </a>
+
+    </div>
+
+</body>
+</html>
