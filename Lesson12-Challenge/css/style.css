@@ -1,0 +1,24 @@
+.TB1 *{
+            border: 3px solid;
+            border-collapse: collapse;
+            border-color: green;
+            background-color:darkseagreen;
+        }
+
+.TB2 *{
+            border: 3px solid;
+            border-collapse: collapse;
+            border-color: green;
+            background-color:darkseagreen;
+            
+}
+
+a:hover{
+    color: yellow;
+}
+a:visited{
+    color: aqua;
+}
+a:active{
+    color:blue;
+}
