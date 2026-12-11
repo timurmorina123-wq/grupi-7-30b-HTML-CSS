@@ -1,0 +1,52 @@
+ul{
+    list-style-type: none;
+    padding: 15px 25px;
+    border: 2px solid grey;
+    font-size: 20;
+    background-color: #ffe4a3;
+
+}
+ul li{
+    padding: 8px 16px;
+    border-bottom: 1px solid grey;
+}
+ol{
+    list-style-type: upper-roman;
+    background: #ffe4a3;
+    padding: 15px;
+}
+ol li{
+    background: #ffe4a3;
+    padding: 15px;
+    margin-left: 30px;
+}
+td th{
+    border: 5px solid #ffe4a3;
+    padding: 15px;
+}
+table{
+    border-collapse: collapse;
+}
+tbody tr:nth-child(odd){
+    background-color: #ffe4a3;
+}
+tbody tr:nth-child(even){
+    background-color: red;
+}
+div{
+    overflow: auto;
+    background-color: aquamarine;
+    width: 200px;
+    height: 200px;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td{
+    text-align: left;
+    padding: 10px;
+}
+tr:nth-child(even){
+    background-color: chartreuse;
+}
